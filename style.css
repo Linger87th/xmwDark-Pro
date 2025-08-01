@@ -1,0 +1,8 @@
+.allLink {
+    color: #fff !important;
+    transition: color 200ms ease-in-out !important;
+    cursor: pointer !important;
+}
+.allLink:hover {
+    color: #59bdff !important;
+}
